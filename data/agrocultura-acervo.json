@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T23:08:45.358Z",
+  "generatedAt": "2026-12-03T11:58:11.871Z",
   "parcial": false,
   "errosFontes": {
     "vts": null,
@@ -25,12 +25,27 @@
   },
   "resumo": {
     "materiais": 2124,
-    "vts": 753,
+    "vts": 754,
     "noticias": 387,
-    "coberturas": 987,
-    "coberturaDuplicadosExcluidos": 428
+    "coberturas": 986,
+    "coberturaDuplicadosExcluidos": 429
   },
   "vts": [
+    {
+      "tipo": "vt",
+      "origem": "MATÉRIAS QUE FORAM AO AR_",
+      "aba": "2026",
+      "id": "1452B005548",
+      "ids": [
+        "1452B005548"
+      ],
+      "descricao": "VT QUEIJOS FINOS PR",
+      "reporter": "SAMUEL ROCHA",
+      "data": "05/12/2026",
+      "local": "PARANÁ - PR",
+      "pgm": "392",
+      "afiliada": "TV-FAG"
+    },
     {
       "tipo": "vt",
       "origem": "MATÉRIAS QUE FORAM AO AR_",
@@ -17299,21 +17314,6 @@
       "local": "GOIÁS - GO",
       "pgm": "",
       "afiliada": "TV BRASIL CENTRAL - GO"
-    },
-    {
-      "tipo": "cobertura",
-      "origem": "fonte_agrocultura",
-      "aba": "2026",
-      "id": "1452B005548",
-      "ids": [
-        "1452B005548"
-      ],
-      "descricao": "QUEIJOS FINOS",
-      "reporter": "SAMUEL ROCHA",
-      "data": "27/10/2026",
-      "local": "PARANÁ - PR",
-      "pgm": "",
-      "afiliada": "AGROFAG"
     },
     {
       "tipo": "cobertura",
