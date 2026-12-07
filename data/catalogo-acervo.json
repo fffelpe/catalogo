@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T23:08:30.862Z",
-  "total": 41709,
+  "generatedAt": "2026-12-07T23:27:49.543Z",
+  "total": 41716,
   "registros": [
     {
       "ID": "2822B019835",
@@ -533449,6 +533449,90 @@
       "PROGRAMA": "AGROCULTURA",
       "EDITORIA": "AGRONEGÓCIO",
       "PGM": "391",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005686",
+      "DESCRICAO": "GRÃOS DO CAFÉ + PLANTAÇÃO DE CAFÉ + CAFEZAL",
+      "DATA": "05/12/2026",
+      "LOCAL": "MINAS GERAIS - MG",
+      "REPORTER": "JOÃO RAFAEL",
+      "AFILIADA_EMISSORA": "ANTV / MG",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "392",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005700",
+      "DESCRICAO": "COLHEITA DA SOJA + GRÃOS DE SOJA +",
+      "DATA": "05/12/2026",
+      "LOCAL": "PARÁ - PA",
+      "REPORTER": "LUIZ OCTÁVIO LUCAS",
+      "AFILIADA_EMISSORA": "",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "392",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005691",
+      "DESCRICAO": "COLHEITA DO MILHO + LAVOURA",
+      "DATA": "07/12/2026",
+      "LOCAL": "MATO GROSSO DO SUL - MS",
+      "REPORTER": "KELLY MARTINS",
+      "AFILIADA_EMISSORA": "TVE / MS",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "392",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005684",
+      "DESCRICAO": "COLHEITA DO TRIGO",
+      "DATA": "02/12/2026",
+      "LOCAL": "PARANÁ - PR",
+      "REPORTER": "AMANDA DALLA COSTA",
+      "AFILIADA_EMISSORA": "TV-FAG",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "392",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005685",
+      "DESCRICAO": "EXCESSO CHUVAS",
+      "DATA": "02/12/2026",
+      "LOCAL": "PARANÁ - PR",
+      "REPORTER": "AMANDA DALLA COSTA",
+      "AFILIADA_EMISSORA": "TV-FAG",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "392",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005687",
+      "DESCRICAO": "PLANTIO MILHO",
+      "DATA": "02/12/2026",
+      "LOCAL": "PARANÁ - PR",
+      "REPORTER": "AMANDA DALLA COSTA",
+      "AFILIADA_EMISSORA": "TV-FAG",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "392",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005688",
+      "DESCRICAO": "PLANTIO DE SOJA",
+      "DATA": "02/12/2026",
+      "LOCAL": "PARANÁ - PR",
+      "REPORTER": "AMANDA DALLA COSTA",
+      "AFILIADA_EMISSORA": "TV-FAG",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "392",
       "DURACOES": {}
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T05:01:17.858Z",
+  "generatedAt": "2026-12-07T23:28:27.802Z",
   "items": {
     "2822B019835": {
       "title": "Pessoas Andando de Bicicleta — Ciclo Faixa",
@@ -1059362,6 +1059362,245 @@
       "manualPlaces": [],
       "organizations": [
         "UB PLAY"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005686": {
+      "title": "Grãos do Café — Plantação de Café",
+      "manualTitle": "",
+      "keywords": [
+        "grãos do café",
+        "plantação de café",
+        "cafezal",
+        "agronegócio",
+        "agrocultura",
+        "antv / mg",
+        "minas gerais - mg",
+        "andradas",
+        "andradas - mg"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "JOÃO RAFAEL"
+      ],
+      "manualPeople": [],
+      "places": [
+        "MINAS GERAIS - MG",
+        "ANDRADAS",
+        "ANDRADAS - MG"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "ANTV / MG"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005700": {
+      "title": "Colheita da Soja — Grãos de Soja",
+      "manualTitle": "",
+      "keywords": [
+        "colheita da soja",
+        "grãos de soja",
+        "agronegócio",
+        "agrocultura",
+        "pará - pa",
+        "soja",
+        "colheita",
+        "grãos"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "LUIZ OCTÁVIO LUCAS"
+      ],
+      "manualPeople": [],
+      "places": [
+        "PARÁ - PA"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005691": {
+      "title": "Colheita do Milho — Lavoura",
+      "manualTitle": "",
+      "keywords": [
+        "colheita do milho",
+        "lavoura",
+        "agronegócio",
+        "agrocultura",
+        "tve / ms",
+        "mato grosso do sul - ms",
+        "campo grande",
+        "campo grande - ms"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "KELLY MARTINS"
+      ],
+      "manualPeople": [],
+      "places": [
+        "MATO GROSSO DO SUL - MS",
+        "CAMPO GRANDE",
+        "CAMPO GRANDE - MS"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TVE / MS"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005684": {
+      "title": "Colheita do Trigo",
+      "manualTitle": "",
+      "keywords": [
+        "colheita do trigo",
+        "agronegócio",
+        "agrocultura",
+        "tv-fag",
+        "paraná - pr",
+        "cascavel",
+        "cascavel - pr",
+        "colheita",
+        "trigo"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "AMANDA DALLA COSTA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "PARANÁ - PR",
+        "CASCAVEL",
+        "CASCAVEL - PR"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV-FAG"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005685": {
+      "title": "Excesso Chuvas",
+      "manualTitle": "",
+      "keywords": [
+        "excesso chuvas",
+        "agronegócio",
+        "agrocultura",
+        "tv-fag",
+        "paraná - pr",
+        "cascavel",
+        "cascavel - pr",
+        "excesso",
+        "chuvas"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "AMANDA DALLA COSTA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "PARANÁ - PR",
+        "CASCAVEL",
+        "CASCAVEL - PR"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV-FAG"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005687": {
+      "title": "Plantio Milho",
+      "manualTitle": "",
+      "keywords": [
+        "plantio milho",
+        "agronegócio",
+        "agrocultura",
+        "tv-fag",
+        "paraná - pr",
+        "cascavel",
+        "cascavel - pr",
+        "plantio",
+        "milho"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "AMANDA DALLA COSTA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "PARANÁ - PR",
+        "CASCAVEL",
+        "CASCAVEL - PR"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV-FAG"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005688": {
+      "title": "Plantio de Soja",
+      "manualTitle": "",
+      "keywords": [
+        "plantio de soja",
+        "agronegócio",
+        "agrocultura",
+        "tv-fag",
+        "paraná - pr",
+        "cascavel",
+        "cascavel - pr",
+        "plantio",
+        "soja"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "AMANDA DALLA COSTA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "PARANÁ - PR",
+        "CASCAVEL",
+        "CASCAVEL - PR"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV-FAG"
       ],
       "manualOrganizations": [],
       "segments": []

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:58:11.871Z",
+  "generatedAt": "2026-12-07T23:28:10.778Z",
   "parcial": false,
   "errosFontes": {
     "vts": null,
@@ -24,9 +24,9 @@
     ]
   },
   "resumo": {
-    "materiais": 2124,
+    "materiais": 2131,
     "vts": 754,
-    "noticias": 387,
+    "noticias": 394,
     "coberturas": 986,
     "coberturaDuplicadosExcluidos": 429
   },
@@ -11343,6 +11343,111 @@
     }
   ],
   "noticias": [
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005691",
+      "ids": [
+        "1452B005691"
+      ],
+      "descricao": "COLHEITA DO MILHO + LAVOURA",
+      "reporter": "KELLY MARTINS",
+      "data": "07/12/2026",
+      "local": "MATO GROSSO DO SUL - MS",
+      "pgm": "392",
+      "afiliada": "TVE / MS"
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005700",
+      "ids": [
+        "1452B005700"
+      ],
+      "descricao": "COLHEITA DA SOJA + GRÃOS DE SOJA +",
+      "reporter": "LUIZ OCTÁVIO LUCAS",
+      "data": "05/12/2026",
+      "local": "PARÁ - PA",
+      "pgm": "392",
+      "afiliada": ""
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005686",
+      "ids": [
+        "1452B005686"
+      ],
+      "descricao": "GRÃOS DO CAFÉ + PLANTAÇÃO DE CAFÉ + CAFEZAL",
+      "reporter": "JOÃO RAFAEL",
+      "data": "05/12/2026",
+      "local": "MINAS GERAIS - MG",
+      "pgm": "392",
+      "afiliada": "ANTV / MG"
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005684",
+      "ids": [
+        "1452B005684"
+      ],
+      "descricao": "COLHEITA DO TRIGO",
+      "reporter": "AMANDA DALLA COSTA",
+      "data": "02/12/2026",
+      "local": "PARANÁ - PR",
+      "pgm": "392",
+      "afiliada": "TV-FAG"
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005685",
+      "ids": [
+        "1452B005685"
+      ],
+      "descricao": "EXCESSO CHUVAS",
+      "reporter": "AMANDA DALLA COSTA",
+      "data": "02/12/2026",
+      "local": "PARANÁ - PR",
+      "pgm": "392",
+      "afiliada": "TV-FAG"
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005688",
+      "ids": [
+        "1452B005688"
+      ],
+      "descricao": "PLANTIO DE SOJA",
+      "reporter": "AMANDA DALLA COSTA",
+      "data": "02/12/2026",
+      "local": "PARANÁ - PR",
+      "pgm": "392",
+      "afiliada": "TV-FAG"
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005687",
+      "ids": [
+        "1452B005687"
+      ],
+      "descricao": "PLANTIO MILHO",
+      "reporter": "AMANDA DALLA COSTA",
+      "data": "02/12/2026",
+      "local": "PARANÁ - PR",
+      "pgm": "392",
+      "afiliada": "TV-FAG"
+    },
     {
       "tipo": "noticias",
       "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
