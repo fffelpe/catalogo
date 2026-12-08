@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T23:28:27.802Z",
+  "generatedAt": "2026-12-08T20:49:00.882Z",
   "items": {
     "2822B019835": {
       "title": "Pessoas Andando de Bicicleta — Ciclo Faixa",
@@ -1059601,6 +1059601,210 @@
       "manualPlaces": [],
       "organizations": [
         "TV-FAG"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005693": {
+      "title": "Produção de Mandioca — Plantação de Mandioca",
+      "manualTitle": "",
+      "keywords": [
+        "plantação de mandioca",
+        "agronegócio",
+        "agrocultura",
+        "sergipe - se",
+        "mandioca",
+        "plantação"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "SERGIPE - SE"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005694": {
+      "title": "Produção de Mandioca — Plantação de Mandioca",
+      "manualTitle": "",
+      "keywords": [
+        "plantação de mandioca",
+        "agronegócio",
+        "agrocultura",
+        "sergipe - se",
+        "mandioca",
+        "plantação"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "SERGIPE - SE"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005695": {
+      "title": "Produção de Mandioca — Plantação de Mandioca",
+      "manualTitle": "",
+      "keywords": [
+        "plantação de mandioca",
+        "agronegócio",
+        "agrocultura",
+        "sergipe - se",
+        "mandioca",
+        "plantação"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "SERGIPE - SE"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005696": {
+      "title": "Plantação de Feijão — Lavoura de Feijão",
+      "manualTitle": "",
+      "keywords": [
+        "plantação de feijão",
+        "lavoura de feijão",
+        "agronegócio",
+        "agrocultura",
+        "sergipe - se",
+        "feijão",
+        "plantação",
+        "lavoura"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "SERGIPE - SE"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005697": {
+      "title": "Plantação de Feijão — Lavoura de Feijão",
+      "manualTitle": "",
+      "keywords": [
+        "plantação de feijão",
+        "lavoura de feijão",
+        "agronegócio",
+        "agrocultura",
+        "sergipe - se",
+        "feijão",
+        "plantação",
+        "lavoura"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "SERGIPE - SE"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1009B066368": {
+      "title": "Vendas de Tuias no Ceagesp — Ceasa - SP",
+      "manualTitle": "",
+      "keywords": [
+        "vendas de tuias no ceagesp",
+        "ceasa - sp",
+        "agronegócio",
+        "jornal da cultura",
+        "tv cultura - sp",
+        "são paulo - sp",
+        "são paulo",
+        "ceagesp",
+        "vendas",
+        "ceasa",
+        "tuias"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "JERÔNIMO MORAES"
+      ],
+      "manualPeople": [],
+      "places": [
+        "SÃO PAULO - SP",
+        "SÃO PAULO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV CULTURA - SP"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005715": {
+      "title": "Vinícola em Canela / Rs — Produção de Vinhos",
+      "manualTitle": "",
+      "keywords": [
+        "vinícola em canela / rs",
+        "parreirais",
+        "agronegócio",
+        "agrocultura",
+        "tv cultura - sp",
+        "rio grande do sul - rs",
+        "são paulo",
+        "são paulo - sp"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "BRUNO FAUSTINO"
+      ],
+      "manualPeople": [],
+      "places": [
+        "RIO GRANDE DO SUL - RS",
+        "SÃO PAULO",
+        "SÃO PAULO - SP"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV CULTURA - SP"
       ],
       "manualOrganizations": [],
       "segments": []

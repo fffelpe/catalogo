@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:28:10.778Z",
+  "generatedAt": "2026-12-08T20:48:43.310Z",
   "parcial": false,
   "errosFontes": {
     "vts": null,
@@ -24,10 +24,10 @@
     ]
   },
   "resumo": {
-    "materiais": 2131,
+    "materiais": 2139,
     "vts": 754,
     "noticias": 394,
-    "coberturas": 986,
+    "coberturas": 994,
     "coberturaDuplicadosExcluidos": 429
   },
   "vts": [
@@ -17255,6 +17255,126 @@
     }
   ],
   "coberturas": [
+    {
+      "tipo": "cobertura",
+      "origem": "fonte_agrocultura",
+      "aba": "2026",
+      "id": "1452B005715",
+      "ids": [
+        "1452B005715"
+      ],
+      "descricao": "VINÍCOLA EM CANELA / RS + PRODUÇÃO DE VINHOS + PARREIRAIS",
+      "reporter": "BRUNO FAUSTINO",
+      "data": "08/12/2026",
+      "local": "RIO GRANDE DO SUL - RS",
+      "pgm": "",
+      "afiliada": "TV CULTURA - SP"
+    },
+    {
+      "tipo": "cobertura",
+      "origem": "fonte_agrocultura",
+      "aba": "2026",
+      "id": "1452B005693",
+      "ids": [
+        "1452B005693"
+      ],
+      "descricao": "GERAIS PRODUÇÃO DE MANDIOCA + PLANTAÇÃO DE MANDIOCA",
+      "reporter": "",
+      "data": "03/12/2026",
+      "local": "SERGIPE - SE",
+      "pgm": "",
+      "afiliada": ""
+    },
+    {
+      "tipo": "cobertura",
+      "origem": "fonte_agrocultura",
+      "aba": "2026",
+      "id": "1452B005694",
+      "ids": [
+        "1452B005694"
+      ],
+      "descricao": "GERAIS PRODUÇÃO DE MANDIOCA + PLANTAÇÃO DE MANDIOCA",
+      "reporter": "",
+      "data": "03/12/2026",
+      "local": "SERGIPE - SE",
+      "pgm": "",
+      "afiliada": ""
+    },
+    {
+      "tipo": "cobertura",
+      "origem": "fonte_agrocultura",
+      "aba": "2026",
+      "id": "1452B005695",
+      "ids": [
+        "1452B005695"
+      ],
+      "descricao": "GERAIS PRODUÇÃO DE MANDIOCA + PLANTAÇÃO DE MANDIOCA",
+      "reporter": "",
+      "data": "03/12/2026",
+      "local": "SERGIPE - SE",
+      "pgm": "",
+      "afiliada": ""
+    },
+    {
+      "tipo": "cobertura",
+      "origem": "fonte_agrocultura",
+      "aba": "2026",
+      "id": "1452B005696",
+      "ids": [
+        "1452B005696"
+      ],
+      "descricao": "PLANTAÇÃO DE FEIJÃO + LAVOURA DE FEIJÃO",
+      "reporter": "",
+      "data": "03/12/2026",
+      "local": "SERGIPE - SE",
+      "pgm": "",
+      "afiliada": ""
+    },
+    {
+      "tipo": "cobertura",
+      "origem": "fonte_agrocultura",
+      "aba": "2026",
+      "id": "1452B005697",
+      "ids": [
+        "1452B005697"
+      ],
+      "descricao": "PLANTAÇÃO DE FEIJÃO + LAVOURA DE FEIJÃO",
+      "reporter": "",
+      "data": "03/12/2026",
+      "local": "SERGIPE - SE",
+      "pgm": "",
+      "afiliada": ""
+    },
+    {
+      "tipo": "cobertura",
+      "origem": "fonte_agrocultura",
+      "aba": "2026",
+      "id": "1009B066288",
+      "ids": [
+        "1009B066288"
+      ],
+      "descricao": "",
+      "reporter": "JERÔNIMO MORAES",
+      "data": "02/12/2026",
+      "local": "SÃO PAULO - SP",
+      "pgm": "",
+      "afiliada": "TV CULTURA - SP"
+    },
+    {
+      "tipo": "cobertura",
+      "origem": "fonte_agrocultura",
+      "aba": "2026",
+      "id": "1009B066368",
+      "ids": [
+        "1009B066368"
+      ],
+      "descricao": "VENDAS DE TUIAS NO CEAGESP + CEASA - SP +",
+      "reporter": "JERÔNIMO MORAES",
+      "data": "02/12/2026",
+      "local": "SÃO PAULO - SP",
+      "pgm": "",
+      "afiliada": "TV CULTURA - SP"
+    },
     {
       "tipo": "cobertura",
       "origem": "fonte_agrocultura",
