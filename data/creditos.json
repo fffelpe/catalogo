@@ -1,4 +1,190 @@
 {
+  "1452B005682": {
+    "materia": "GCS",
+    "fontes": [
+      {
+        "nome": "ELAINE SILVA",
+        "cargo": "AQUIDAUANA - MS"
+      },
+      {
+        "nome": "IMAGENS",
+        "cargo": "JUAREZ XAVIER E ARQUIVO"
+      },
+      {
+        "nome": "SONORA",
+        "cargo": "Dr. Marcus Vinicius Morais de Oliveira"
+      },
+      {
+        "nome": "Universidade Estadual de Mato Grosso do Sul (UEMS)",
+        "cargo": "Dra. Dirce Ferreira Luz"
+      },
+      {
+        "nome": "Universidade Federal de Mato Grosso do Sul (UFMS)"
+      }
+    ],
+    "creditos": {},
+    "textoCompleto": "GCS | ELAINE SILVA | AQUIDAUANA - MS | IMAGENS | JUAREZ XAVIER E ARQUIVO | SONORA | Dr. Marcus Vinicius Morais de Oliveira | Universidade Estadual de Mato Grosso do Sul (UEMS) | Dra. Dirce Ferreira Luz | Universidade Federal de Mato Grosso do Sul (UFMS)",
+    "arquivo": {
+      "id": "1HxGPR_jRXGPTpnpPaXeDSvSUBePJbEDjxwgBP1LteRQ",
+      "nome": "1452B005682",
+      "mimeType": "application/vnd.google-apps.document",
+      "atualizadoEm": "2026-12-08T19:53:05.926Z",
+      "url": "https://docs.google.com/document/d/1HxGPR_jRXGPTpnpPaXeDSvSUBePJbEDjxwgBP1LteRQ/edit?usp=drivesdk"
+    },
+    "origem": "Google Drive",
+    "selecao": {
+      "tipo": "unico",
+      "motivo": "único documento disponível"
+    }
+  },
+  "1452B005714": {
+    "materia": "Linha fina:",
+    "fontes": [
+      {
+        "nome": "PEQUI EM ALTA",
+        "cargo": "RIO VERDE SE TORNOU O LOCAL ONDE MAIS PESSOAS ESTÃO A PROCURA DO FRUTO"
+      },
+      {
+        "nome": "WESLEY SANTOS",
+        "cargo": "IMAGENS/EDIÇÃO"
+      },
+      {
+        "nome": "GIVALDO SIMPLICIO"
+      }
+    ],
+    "creditos": {},
+    "textoCompleto": "Linha fina: | PEQUI EM ALTA | EMBAIXO: | RIO VERDE SE TORNOU O LOCAL ONDE MAIS PESSOAS ESTÃO A PROCURA DO FRUTO | REPORTER: | WESLEY SANTOS | IMAGENS/EDIÇÃO | GIVALDO SIMPLICIO",
+    "arquivo": {
+      "id": "1Y-2ABT1q7TuXHUqhtxeed_9UNVdT7BWza_oBhKrbgj4",
+      "nome": "1452B005714",
+      "mimeType": "application/vnd.google-apps.document",
+      "atualizadoEm": "2026-12-08T19:52:14.527Z",
+      "url": "https://docs.google.com/document/d/1Y-2ABT1q7TuXHUqhtxeed_9UNVdT7BWza_oBhKrbgj4/edit?usp=drivesdk"
+    },
+    "origem": "Google Drive",
+    "selecao": {
+      "tipo": "unico",
+      "motivo": "único documento disponível"
+    }
+  },
+  "1452B005712": {
+    "materia": "CABEÇA LEANDRO EPC",
+    "fontes": [
+      {
+        "nome": "Municípios da região Oeste do Paraná registram casos de ferrugem-asiática em lavouras de soja nesta safra...",
+        "cargo": "CABEÇA JARDEL EPC"
+      },
+      {
+        "nome": "OFF 01",
+        "cargo": "Os primeiros sinais da ferrugem costumam aparecer nas folhas mais perto do chão. São pequenos pontos escuros que podem passar despercebidos pra quem olha a plantação de cima. O Omari é produtor e engenheiro agrônomo. Além de examinar as folhas, ele usa um coletor que captura os esporos, partículas do fungo que o vento leva de uma lavoura pra outra.//"
+      },
+      {
+        "nome": "Sonora — Omari Dangelo Forlin Dildey - Produtor Rural e Engenheiro Agrônomo",
+        "cargo": "Passagem — JARDEL SANTOS"
+      },
+      {
+        "nome": "Aqui na lavoura, o tempo também pesa na decisão de quando aplicar o fungicida. Se faz calor e as folhas da soja ficam úmidas por várias horas seguidas, o fungo encontra condições pra se desenvolver.//",
+        "cargo": "OFF 02"
+      },
+      {
+        "nome": "Nessas condições, o produtor precisa acompanhar a lavoura de perto. Em Toledo, muitos agricultores já tomam esse cuidado antes mesmo de aparecerem as primeiras manchas nas folhas.//",
+        "cargo": "Sonora — Genuir Nodari – PRESIDENTE STAF (Sindicato dos Trabalhadores e da Agricultura Familiar de Toledo)"
+      },
+      {
+        "nome": "OFF 03",
+        "cargo": "((((((Entra arte mapa do Oeste))))))"
+      },
+      {
+        "nome": "Até dois de dezembro, o levantamento do Consórcio Antiferrugem apontava doze ocorrências em oito municípios do Oeste do Paraná. Toledo é um deles.//",
+        "cargo": "((((((Sobe gráfico Paraná e Brasil)))))"
+      },
+      {
+        "nome": "Naquela data, sete em cada dez registros do país estavam no Paraná. Eram 32 no estado, de um total de 45 no Brasil.//",
+        "cargo": "((((((Sobe gráfico das duas safras))))))"
+      },
+      {
+        "nome": "No Brasil, os registros até o fim de novembro mais que triplicaram de uma safra pra outra. Nas lavouras comerciais de soja, passaram de nove em 2025 pra 32 no mesmo período de 2026.//",
+        "cargo": "MONITORAMENTO"
+      },
+      {
+        "nome": "Na regional de Toledo, que abrange vinte municípios, os coletores já indicavam a presença do fungo no ar no fim de outubro. Desde então, os técnicos encontraram esporos nas amostras de 23 dos 25 equipamentos. Com esse aviso e o acompanhamento das lavouras, é possível evitar aplicações desnecessárias.//",
+        "cargo": "Sonora — Anderson Luis Heling - Engenheiro Agrônomo do IDR-Paraná"
+      },
+      {
+        "nome": "FICHA TÉCNICA"
+      }
+    ],
+    "creditos": {
+      "reportagem": "Jardel Santos"
+    },
+    "textoCompleto": "CABEÇA LEANDRO EPC | Municípios da região Oeste do Paraná registram casos de ferrugem-asiática em lavouras de soja nesta safra... | CABEÇA JARDEL EPC | OFF 01 | Os primeiros sinais da ferrugem costumam aparecer nas folhas mais perto do chão. São pequenos pontos escuros que podem passar despercebidos pra quem olha a plantação de cima. O Omari é produtor e engenheiro agrônomo. Além de examinar as folhas, ele usa um coletor que captura os esporos, partículas do fungo que o vento leva de uma lavoura pra outra.// | Sonora — Omari Dangelo Forlin Dildey - Produtor Rural e Engenheiro Agrônomo | Passagem — JARDEL SANTOS | Aqui na lavoura, o tempo também pesa na decisão de quando aplicar o fungicida. Se faz calor e as folhas da soja ficam úmidas por várias horas seguidas, o fungo encontra condições pra se desenvolver.// | OFF 02 | Nessas condições, o produtor precisa acompanhar a lavoura de perto. Em Toledo, muitos agricultores já tomam esse cuidado antes mesmo de aparecerem as primeiras manchas nas folhas.// | Sonora — Genuir Nodari – PRESIDENTE STAF (Sindicato dos Trabalhadores e da Agricultura Familiar de Toledo) | OFF 03 | ((((((Entra arte mapa do Oeste)))))) | Até dois de dezembro, o levantamento do Consórcio Antiferrugem apontava doze ocorrências em oito municípios do Oeste do Paraná. Toledo é um deles.// | ((((((Sobe gráfico Paraná e Brasil))))) | Naquela data, sete em cada dez registros do país estavam no Paraná. Eram 32 no estado, de um total de 45 no Brasil.// | ((((((Sobe gráfico das duas safras)))))) | No Brasil, os registros até o fim de novembro mais que triplicaram de uma safra pra outra. Nas lavouras comerciais de soja, passaram de nove em 2025 pra 32 no mesmo período de 2026.// | MONITORAMENTO | Na regional de Toledo, que abrange vinte municípios, os coletores já indicavam a presença do fungo no ar no fim de outubro. Desde então, os técnicos encontraram esporos nas amostras de 23 dos 25 equipamentos. Com esse aviso e o acompanhamento das lavouras, é possível evitar aplicações desnecessárias.// | Sonora — Anderson Luis Heling - Engenheiro Agrônomo do IDR-Paraná | FICHA TÉCNICA | Reportagem: Jardel Santos | Edição e imagens: Handrey Zoz | Sonora: Genuir Nodari – PRESIDENTE STAF (Sindicato dos Trabalhadores e da Agricultura Familiar de Toledo) | Sonora: Omari Dangelo Forlin Dildey - Produtor Rural e Engenheiro Agrônomo | Sonora: Anderson Luis Heling - Engenheiro Agrônomo do IDR-Paraná | Fontes: https://www.embrapa.br/web/soja/ferrugem/consorcioantiferrugem | https://consorcioantiferrugem.net/#/main | https://idr.mapas.pr.gov.br/ferrugem | https://www.idrparana.pr.gov.br/Pagina/Manejo-Integrado-de-Doencas-da-Soja",
+    "arquivo": {
+      "id": "1FTWnVCz4qtrffdYAVKVJxr6V1HL4jp4JDXssl69klms",
+      "nome": "1452B005712",
+      "mimeType": "application/vnd.google-apps.document",
+      "atualizadoEm": "2026-12-08T19:51:43.160Z",
+      "url": "https://docs.google.com/document/d/1FTWnVCz4qtrffdYAVKVJxr6V1HL4jp4JDXssl69klms/edit?usp=drivesdk"
+    },
+    "origem": "Google Drive",
+    "selecao": {
+      "tipo": "unico",
+      "motivo": "único documento disponível"
+    }
+  },
+  "1452B005716": {
+    "materia": "O QUE A CIÊNCIA DA REPRODUÇÃO ANIMAL TEM A VER COM O LEITE QUE CHEGA À NOSSA MESA? CADA VEZ MAIS, OS PRODUTORES BRASILEIROS RECORREM À TECNOLOGIA PARA MELHORAR A FERTILIDADE E A PRODUTIVIDADE DOS REBANHOS. UMA EXPERIÊNCIA NO INTERIOR DE SÃO PAULO MOSTRA COMO O CONHECIMENTO CIENTÍFICO PODE TRANSFORMAR OS RESULTADOS DE UMA PROPRIEDADE RURAL. QUEM NOS LEVA PARA CONHECER ESSE TRABALHO É O REPÓRTER BRUNO FAUSTINO.",
+    "fontes": [
+      {
+        "nome": "/////////////RODA COMP////////////////",
+        "cargo": "DEIXA (NO DESCE SOM)"
+      },
+      {
+        "nome": "SÉRGIO FERRAZ SIBEIRO FILHO",
+        "cargo": "DIRETOR-GERAL DE PRODUÇÃO – FAZENDA BELA VISTA"
+      },
+      {
+        "nome": "BRUNO FAUSTINO",
+        "cargo": "TAPIRATIBA / SP"
+      },
+      {
+        "nome": "TIAGO DE OLIVEIRA CARNEIRO",
+        "cargo": "MÉDICO-VETERINÁRIO E COORDENADOR TÉCNICO – FAZENDA BELA VISTA"
+      },
+      {
+        "nome": "+ 1,8 MILHÃO DE DOSES DE SÊMEN",
+        "cargo": "JULHO E SETEMBRO DE 2026"
+      },
+      {
+        "nome": "+ 9,3%",
+        "cargo": "CARLOS EDUARDO CARDOSO CONSENTINI"
+      },
+      {
+        "nome": "GERENTE TÉCNICO – GLOBALGEN",
+        "cargo": "IMAGENS"
+      },
+      {
+        "nome": "GUSTAVO MECA / DIVULGAÇÃO GLOBALGEN",
+        "cargo": "EDIÇÃO E FINALIZAÇÃO"
+      },
+      {
+        "nome": "BRUNO FAUSTINO"
+      }
+    ],
+    "creditos": {},
+    "textoCompleto": "O QUE A CIÊNCIA DA REPRODUÇÃO ANIMAL TEM A VER COM O LEITE QUE CHEGA À NOSSA MESA? CADA VEZ MAIS, OS PRODUTORES BRASILEIROS RECORREM À TECNOLOGIA PARA MELHORAR A FERTILIDADE E A PRODUTIVIDADE DOS REBANHOS. UMA EXPERIÊNCIA NO INTERIOR DE SÃO PAULO MOSTRA COMO O CONHECIMENTO CIENTÍFICO PODE TRANSFORMAR OS RESULTADOS DE UMA PROPRIEDADE RURAL. QUEM NOS LEVA PARA CONHECER ESSE TRABALHO É O REPÓRTER BRUNO FAUSTINO. | /////////////RODA COMP//////////////// | DEIXA (NO DESCE SOM) | TEMPO: 8`10`` | SÉRGIO FERRAZ SIBEIRO FILHO | DIRETOR-GERAL DE PRODUÇÃO – FAZENDA BELA VISTA | BRUNO FAUSTINO | TAPIRATIBA / SP | TIAGO DE OLIVEIRA CARNEIRO | MÉDICO-VETERINÁRIO E COORDENADOR TÉCNICO – FAZENDA BELA VISTA | ESCREVER NA TELA: | + 1,8 MILHÃO DE DOSES DE SÊMEN | JULHO E SETEMBRO DE 2026 | + 9,3% | CARLOS EDUARDO CARDOSO CONSENTINI | GERENTE TÉCNICO – GLOBALGEN | IMAGENS | GUSTAVO MECA / DIVULGAÇÃO GLOBALGEN | EDIÇÃO E FINALIZAÇÃO | BRUNO FAUSTINO",
+    "arquivo": {
+      "id": "1mVRYyu_TJl466ZWTNpGUkmlE4fRPoApyeIzO30OU59U",
+      "nome": "1452B005716",
+      "mimeType": "application/vnd.google-apps.document",
+      "atualizadoEm": "2026-12-08T19:51:02.068Z",
+      "url": "https://docs.google.com/document/d/1mVRYyu_TJl466ZWTNpGUkmlE4fRPoApyeIzO30OU59U/edit?usp=drivesdk"
+    },
+    "origem": "Google Drive",
+    "selecao": {
+      "tipo": "unico",
+      "motivo": "único documento disponível"
+    }
+  },
   "1452B005651": {
     "materia": "ELAINE SILVA",
     "fontes": [
