@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:48:43.310Z",
+  "generatedAt": "2026-12-14T19:05:40.851Z",
   "parcial": false,
   "errosFontes": {
     "vts": null,
@@ -24,13 +24,28 @@
     ]
   },
   "resumo": {
-    "materiais": 2139,
-    "vts": 754,
-    "noticias": 394,
+    "materiais": 2143,
+    "vts": 755,
+    "noticias": 397,
     "coberturas": 994,
     "coberturaDuplicadosExcluidos": 429
   },
   "vts": [
+    {
+      "tipo": "vt",
+      "origem": "MATÉRIAS QUE FORAM AO AR_",
+      "aba": "2026",
+      "id": "1452B005722",
+      "ids": [
+        "1452B005722"
+      ],
+      "descricao": "VT GADO PANTANEIRO",
+      "reporter": "ELAINE SILVA",
+      "data": "12/12/2026",
+      "local": "",
+      "pgm": "393",
+      "afiliada": "TVE / MS"
+    },
     {
       "tipo": "vt",
       "origem": "MATÉRIAS QUE FORAM AO AR_",
@@ -11343,6 +11358,51 @@
     }
   ],
   "noticias": [
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005713",
+      "ids": [
+        "1452B005713"
+      ],
+      "descricao": "CITY FARM",
+      "reporter": "SAMUEL ROCHA",
+      "data": "12/12/2026",
+      "local": "TOLEDO - PR",
+      "pgm": "393",
+      "afiliada": "TV BRASIL CENTRAL / GO"
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005712",
+      "ids": [
+        "1452B005712"
+      ],
+      "descricao": "GERAIS FERRUGEM DA SOJA",
+      "reporter": "JARDEL SANTOS",
+      "data": "12/12/2026",
+      "local": "PARANÁ - PR",
+      "pgm": "393",
+      "afiliada": "CATVE / PR"
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005714",
+      "ids": [
+        "1452B005714"
+      ],
+      "descricao": "SAFRA DE PEQUI",
+      "reporter": "WESLEY SANTOS",
+      "data": "12/12/2026",
+      "local": "GOIÁS - GO",
+      "pgm": "393",
+      "afiliada": "TV BRASIL CENTRAL / GO"
+    },
     {
       "tipo": "noticias",
       "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",

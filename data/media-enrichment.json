@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:49:00.882Z",
+  "generatedAt": "2026-12-14T19:05:53.575Z",
   "items": {
     "2822B019835": {
       "title": "Pessoas Andando de Bicicleta — Ciclo Faixa",
@@ -1059805,6 +1059805,151 @@
       "manualPlaces": [],
       "organizations": [
         "TV CULTURA - SP"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005713": {
+      "title": "City Farm",
+      "manualTitle": "",
+      "keywords": [
+        "city farm",
+        "agronegócio",
+        "agrocultura",
+        "tv brasil central / go",
+        "toledo - pr",
+        "cascavel",
+        "paraná - pr",
+        "cascavel - pr"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "SAMUEL ROCHA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "TOLEDO - PR",
+        "CASCAVEL",
+        "PARANÁ - PR",
+        "CASCAVEL - PR"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL / GO"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005714": {
+      "title": "Safra de Pequi",
+      "manualTitle": "",
+      "keywords": [
+        "safra de pequi",
+        "agronegócio",
+        "pessoas",
+        "procura",
+        "tornou",
+        "fruto",
+        "linha",
+        "local",
+        "verde",
+        "fina",
+        "onde",
+        "embaixo"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "WESLEY SANTOS",
+        "PEQUI EM ALTA",
+        "GIVALDO SIMPLICIO"
+      ],
+      "manualPeople": [],
+      "places": [
+        "GOIÁS - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL / GO"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005712": {
+      "title": "Ferrugem da Soja",
+      "manualTitle": "",
+      "keywords": [
+        "agronegócio",
+        "engenheiro",
+        "agrônomo",
+        "folhas",
+        "toledo",
+        "produtor",
+        "paraná",
+        "ferrugem",
+        "gráfico",
+        "lavoura",
+        "brasil",
+        "fungo",
+        "https",
+        "oeste",
+        "omari"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "agronegócio"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "JARDEL SANTOS",
+        "FICHA TÉCNICA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "PARANÁ - PR"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "CATVE / PR"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "1452B005722": {
+      "title": "Vt Gado Pantaneiro",
+      "manualTitle": "",
+      "keywords": [
+        "vt gado pantaneiro",
+        "agrocultura",
+        "tve / ms",
+        "campo grande",
+        "mato grosso do sul - ms",
+        "campo grande - ms",
+        "pantaneiro",
+        "gado"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "ELAINE SILVA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "CAMPO GRANDE",
+        "MATO GROSSO DO SUL - MS",
+        "CAMPO GRANDE - MS"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TVE / MS"
       ],
       "manualOrganizations": [],
       "segments": []

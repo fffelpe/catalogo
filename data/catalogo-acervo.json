@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:48:21.763Z",
-  "total": 41723,
+  "generatedAt": "2026-12-14T19:05:24.613Z",
+  "total": 41727,
   "registros": [
     {
       "ID": "2822B019835",
@@ -533617,6 +533617,54 @@
       "PROGRAMA": "AGROCULTURA",
       "EDITORIA": "AGRONEGÓCIO",
       "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005713",
+      "DESCRICAO": "CITY FARM",
+      "DATA": "12/12/2026",
+      "LOCAL": "TOLEDO - PR",
+      "REPORTER": "SAMUEL ROCHA",
+      "AFILIADA_EMISSORA": "TV BRASIL CENTRAL / GO",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "393",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005714",
+      "DESCRICAO": "SAFRA DE PEQUI",
+      "DATA": "12/12/2026",
+      "LOCAL": "GOIÁS - GO",
+      "REPORTER": "WESLEY SANTOS",
+      "AFILIADA_EMISSORA": "TV BRASIL CENTRAL / GO",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "393",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005712",
+      "DESCRICAO": "GERAIS FERRUGEM DA SOJA",
+      "DATA": "12/12/2026",
+      "LOCAL": "PARANÁ - PR",
+      "REPORTER": "JARDEL SANTOS",
+      "AFILIADA_EMISSORA": "CATVE / PR",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "393",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005722",
+      "DESCRICAO": "VT GADO PANTANEIRO",
+      "DATA": "12/12/2026",
+      "LOCAL": "",
+      "REPORTER": "ELAINE SILVA",
+      "AFILIADA_EMISSORA": "TVE / MS",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "",
+      "PGM": "393",
       "DURACOES": {}
     }
   ]
