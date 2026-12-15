@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:05:53.575Z",
+  "generatedAt": "2026-12-15T15:48:13.584Z",
   "items": {
     "2822B019835": {
       "title": "Pessoas Andando de Bicicleta — Ciclo Faixa",
@@ -1059815,12 +1059815,19 @@
       "keywords": [
         "city farm",
         "agronegócio",
-        "agrocultura",
-        "tv brasil central / go",
-        "toledo - pr",
-        "cascavel",
-        "paraná - pr",
-        "cascavel - pr"
+        "trilha",
+        "city",
+        "farm",
+        "empresas",
+        "campo",
+        "paraná",
+        "feira",
+        "quem",
+        "produtividade",
+        "instituição",
+        "variedades",
+        "agronomia",
+        "expositor"
       ],
       "manualKeywords": [],
       "subjects": [
@@ -1059828,14 +1059835,16 @@
       ],
       "manualSubjects": [],
       "people": [
-        "SAMUEL ROCHA"
+        "SAMUEL ROCHA",
+        "DENILSON MARTINS E JONATHAS DANRLEY"
       ],
       "manualPeople": [],
       "places": [
         "TOLEDO - PR",
         "CASCAVEL",
         "PARANÁ - PR",
-        "CASCAVEL - PR"
+        "CASCAVEL - PR",
+        "EXTENSIONISTA DO IDR / PR"
       ],
       "manualPlaces": [],
       "organizations": [
