@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:05:40.851Z",
+  "generatedAt": "2026-12-16T18:20:19.994Z",
   "parcial": false,
   "errosFontes": {
     "vts": null,
@@ -24,13 +24,43 @@
     ]
   },
   "resumo": {
-    "materiais": 2143,
-    "vts": 755,
+    "materiais": 2145,
+    "vts": 757,
     "noticias": 397,
     "coberturas": 994,
     "coberturaDuplicadosExcluidos": 429
   },
   "vts": [
+    {
+      "tipo": "vt",
+      "origem": "MATÉRIAS QUE FORAM AO AR_",
+      "aba": "2026",
+      "id": "1452B005725",
+      "ids": [
+        "1452B005725"
+      ],
+      "descricao": "VT SOBREMESA CHEF SP",
+      "reporter": "FELIPE NEVES",
+      "data": "19/12/2026",
+      "local": "",
+      "pgm": "394",
+      "afiliada": "TV CULTURA / SP"
+    },
+    {
+      "tipo": "vt",
+      "origem": "MATÉRIAS QUE FORAM AO AR_",
+      "aba": "2026",
+      "id": "1452B005723",
+      "ids": [
+        "1452B005723"
+      ],
+      "descricao": "VT TUIA SP",
+      "reporter": "JERÔNIMO MORAES",
+      "data": "19/12/2026",
+      "local": "",
+      "pgm": "394",
+      "afiliada": "TV CULTURA / SP"
+    },
     {
       "tipo": "vt",
       "origem": "MATÉRIAS QUE FORAM AO AR_",
