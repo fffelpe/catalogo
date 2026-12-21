@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:20:19.994Z",
+  "generatedAt": "2026-12-21T23:19:46.617Z",
   "parcial": false,
   "errosFontes": {
     "vts": null,
@@ -24,9 +24,9 @@
     ]
   },
   "resumo": {
-    "materiais": 2145,
+    "materiais": 2147,
     "vts": 757,
-    "noticias": 397,
+    "noticias": 399,
     "coberturas": 994,
     "coberturaDuplicadosExcluidos": 429
   },
@@ -11388,6 +11388,36 @@
     }
   ],
   "noticias": [
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005732",
+      "ids": [
+        "1452B005732"
+      ],
+      "descricao": "CONAB SAFRA",
+      "reporter": "OSMAR BASTOS",
+      "data": "19/12/2026",
+      "local": "CAMPO GRANDE - MS",
+      "pgm": "394",
+      "afiliada": "TVE / MS"
+    },
+    {
+      "tipo": "noticias",
+      "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",
+      "aba": "2026",
+      "id": "1452B005733",
+      "ids": [
+        "1452B005733"
+      ],
+      "descricao": "SAFRA LARANJA",
+      "reporter": "MAYARA LUNA",
+      "data": "19/12/2026",
+      "local": "SÃO PAULO - SP",
+      "pgm": "394",
+      "afiliada": "TV UNESP / SP"
+    },
     {
       "tipo": "noticias",
       "origem": "NOTÍCIAS E OUTRAS NOTÍCIAS QUE FORAM AO AR",

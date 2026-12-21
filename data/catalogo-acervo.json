@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:19:58.593Z",
-  "total": 41729,
+  "generatedAt": "2026-12-21T23:19:26.169Z",
+  "total": 41731,
   "registros": [
     {
       "ID": "2822B019835",
@@ -533688,6 +533688,30 @@
       "AFILIADA_EMISSORA": "TV CULTURA / SP",
       "PROGRAMA": "AGROCULTURA",
       "EDITORIA": "",
+      "PGM": "394",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005733",
+      "DESCRICAO": "SAFRA LARANJA",
+      "DATA": "19/12/2026",
+      "LOCAL": "SÃO PAULO - SP",
+      "REPORTER": "MAYARA LUNA",
+      "AFILIADA_EMISSORA": "TV UNESP / SP",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
+      "PGM": "394",
+      "DURACOES": {}
+    },
+    {
+      "ID": "1452B005732",
+      "DESCRICAO": "CONAB SAFRA",
+      "DATA": "19/12/2026",
+      "LOCAL": "CAMPO GRANDE - MS",
+      "REPORTER": "OSMAR BASTOS",
+      "AFILIADA_EMISSORA": "TVE / MS",
+      "PROGRAMA": "AGROCULTURA",
+      "EDITORIA": "AGRONEGÓCIO",
       "PGM": "394",
       "DURACOES": {}
     }
