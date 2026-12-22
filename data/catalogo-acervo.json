@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:19:26.169Z",
-  "total": 41731,
+  "generatedAt": "2026-12-22T22:59:03.665Z",
+  "total": 41740,
   "registros": [
     {
       "ID": "2822B019835",
@@ -533713,6 +533713,114 @@
       "PROGRAMA": "AGROCULTURA",
       "EDITORIA": "AGRONEGÓCIO",
       "PGM": "394",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018907",
+      "DESCRICAO": "RENEGOCIAÇÃO DE DÍVIDAS RURAIS",
+      "DATA": "10/12/2026",
+      "LOCAL": "MATO GROSSO DO SUL - MS",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "ECONOMIA",
+      "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018908",
+      "DESCRICAO": "SORTEIO COPA DO MUNDO FEMININA",
+      "DATA": "11/12/2026",
+      "LOCAL": "RIO DE JANEIRO - RJ",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "ESPORTE",
+      "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018909",
+      "DESCRICAO": "CUIDADOS COM ONÇAS PINTADAS",
+      "DATA": "04/12/2026",
+      "LOCAL": "MANAUS - AM",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "MEIO AMBIENTE",
+      "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018910",
+      "DESCRICAO": "PEIXE LEÃO",
+      "DATA": "10/12/2026",
+      "LOCAL": "PERNAMBUCO - PE",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "TV PERNAMBUCO",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "MEIO AMBIENTE",
+      "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018911",
+      "DESCRICAO": "ALCOLUMBRE CHEGANDO COM CAMILO SANTANA",
+      "DATA": "10/12/2026",
+      "LOCAL": "BRASÍLIA - DF",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "TV SENADO",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "POLÍTICA",
+      "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018912",
+      "DESCRICAO": "SENADOR HAMILTON MOURÃO ENTREVISTA",
+      "DATA": "09/12/2026",
+      "LOCAL": "BRASÍLIA - DF",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "TV SENADO",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "POLÍTICA",
+      "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018913",
+      "DESCRICAO": "SENADOR PLÍNIO VALÉRIO",
+      "DATA": "09/12/2026",
+      "LOCAL": "BRASÍLIA - DF",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "TV SENADO",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "POLÍTICA",
+      "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018914",
+      "DESCRICAO": "SENADOR RANDOLFE RODRIGUES",
+      "DATA": "09/12/2026",
+      "LOCAL": "BRASÍLIA - DF",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "TV SENADO",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "POLÍTICA",
+      "PGM": "",
+      "DURACOES": {}
+    },
+    {
+      "ID": "2457B018915",
+      "DESCRICAO": "DISCURSO ALCKMIN CONSELHÃO",
+      "DATA": "10/12/2026",
+      "LOCAL": "BRASÍLIA - DF",
+      "REPORTER": "",
+      "AFILIADA_EMISSORA": "",
+      "PROGRAMA": "JORNAL DA CULTURA",
+      "EDITORIA": "POLÍTICA",
+      "PGM": "",
       "DURACOES": {}
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:20:04.337Z",
+  "generatedAt": "2026-12-22T22:59:26.031Z",
   "items": {
     "2822B019835": {
       "title": "Pessoas Andando de Bicicleta — Ciclo Faixa",
@@ -1060085,6 +1060085,270 @@
       "organizations": [
         "TVE / MS"
       ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018907": {
+      "title": "Renegociação de Dívidas Rurais",
+      "manualTitle": "",
+      "keywords": [
+        "renegociação de dívidas rurais",
+        "economia",
+        "jornal da cultura",
+        "mato grosso do sul - ms",
+        "renegociação",
+        "dívidas",
+        "rurais"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "economia"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "MATO GROSSO DO SUL - MS"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018908": {
+      "title": "Sorteio Copa do Mundo Feminina",
+      "manualTitle": "",
+      "keywords": [
+        "sorteio copa do mundo feminina",
+        "esporte",
+        "jornal da cultura",
+        "rio de janeiro - rj",
+        "feminina",
+        "sorteio",
+        "mundo",
+        "copa"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "esporte"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "RIO DE JANEIRO - RJ"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018909": {
+      "title": "Cuidados com Onças Pintadas",
+      "manualTitle": "",
+      "keywords": [
+        "cuidados com onças pintadas",
+        "meio ambiente",
+        "jornal da cultura",
+        "manaus - am",
+        "cuidados",
+        "pintadas",
+        "onças"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "meio ambiente"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "MANAUS - AM"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018910": {
+      "title": "Peixe Leão",
+      "manualTitle": "",
+      "keywords": [
+        "peixe leão",
+        "meio ambiente",
+        "jornal da cultura",
+        "tv pernambuco",
+        "pernambuco - pe",
+        "peixe",
+        "leão"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "meio ambiente"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "PERNAMBUCO - PE"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV PERNAMBUCO"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018911": {
+      "title": "Alcolumbre Chegando com Camilo Santana",
+      "manualTitle": "",
+      "keywords": [
+        "alcolumbre chegando com camilo santana",
+        "política",
+        "jornal da cultura",
+        "tv senado",
+        "brasília - df",
+        "alcolumbre",
+        "chegando",
+        "santana",
+        "camilo"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "política"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "BRASÍLIA - DF"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "Senado Federal",
+        "TV SENADO"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018912": {
+      "title": "Senador Hamilton Mourão Entrevista",
+      "manualTitle": "",
+      "keywords": [
+        "senador hamilton mourão entrevista",
+        "política",
+        "jornal da cultura",
+        "tv senado",
+        "brasília - df",
+        "entrevista",
+        "hamilton",
+        "senador",
+        "mourão"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "política"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "BRASÍLIA - DF"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "Senado Federal",
+        "TV SENADO"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018913": {
+      "title": "Senador Plínio Valério",
+      "manualTitle": "",
+      "keywords": [
+        "senador plínio valério",
+        "política",
+        "jornal da cultura",
+        "tv senado",
+        "brasília - df",
+        "senador",
+        "valério",
+        "plínio"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "política"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "BRASÍLIA - DF"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "Senado Federal",
+        "TV SENADO"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018914": {
+      "title": "Senador Randolfe Rodrigues",
+      "manualTitle": "",
+      "keywords": [
+        "senador randolfe rodrigues",
+        "política",
+        "jornal da cultura",
+        "tv senado",
+        "brasília - df",
+        "rodrigues",
+        "randolfe",
+        "senador"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "política"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "BRASÍLIA - DF"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "Senado Federal",
+        "TV SENADO"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018915": {
+      "title": "Discurso Alckmin Conselhão",
+      "manualTitle": "",
+      "keywords": [
+        "discurso alckmin conselhão",
+        "política",
+        "jornal da cultura",
+        "brasília - df",
+        "conselhão",
+        "discurso",
+        "alckmin"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "política"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "BRASÍLIA - DF"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
       "manualOrganizations": [],
       "segments": []
     }
