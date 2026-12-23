@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:28:30.786Z",
+  "generatedAt": "2026-12-23T22:06:34.647Z",
   "items": {
     "2822B019835": {
       "title": "Pessoas Andando de Bicicleta — Ciclo Faixa",
@@ -1060149,18 +1060149,29 @@
       "keywords": [
         "cuidados com onças pintadas",
         "meio ambiente",
-        "jornal da cultura",
-        "manaus - am",
+        "cigs",
+        "animais",
         "cuidados",
-        "pintadas",
-        "onças"
+        "onças",
+        "todo",
+        "vida",
+        "especializada",
+        "fala-amazônia",
+        "onça-pintada",
+        "policiamento",
+        "veterinária",
+        "zoologico",
+        "passagem"
       ],
       "manualKeywords": [],
       "subjects": [
         "meio ambiente"
       ],
       "manualSubjects": [],
-      "people": [],
+      "people": [
+        "ANA CLARA AGUIAR",
+        "KLEBER MORAES"
+      ],
       "manualPeople": [],
       "places": [
         "MANAUS - AM"
@@ -1060176,18 +1060187,31 @@
       "keywords": [
         "peixe leão",
         "meio ambiente",
-        "jornal da cultura",
-        "tv pernambuco",
-        "pernambuco - pe",
-        "peixe",
-        "leão"
+        "mergulhadores",
+        "pesquisadores",
+        "coordenador",
+        "peixes-leão",
+        "pesquisador",
+        "engenheiro",
+        "equilíbrio",
+        "exemplares",
+        "pernambuco",
+        "aparência",
+        "costeiras",
+        "monitoram",
+        "registros"
       ],
       "manualKeywords": [],
       "subjects": [
         "meio ambiente"
       ],
       "manualSubjects": [],
-      "people": [],
+      "people": [
+        "MARCELO NÓBREGA",
+        "JULIANO CABRAL",
+        "ZECA PACHECO",
+        "DANISE AVES"
+      ],
       "manualPeople": [],
       "places": [
         "PERNAMBUCO - PE"
@@ -1060357,17 +1060381,27 @@
       "manualTitle": "",
       "keywords": [
         "sabonetes feitos com casca de marisco",
-        "jornal da cultura",
         "sabonetes",
+        "vasconcelos",
+        "guida",
+        "ufdpar",
+        "latep",
+        "renda",
+        "coordenadora",
+        "cyanocyclas",
+        "brasiliana",
         "marisco",
-        "feitos",
-        "casca"
+        "projeto",
+        "desenvolvido",
+        "universidade",
+        "engenharia"
       ],
       "manualKeywords": [],
       "subjects": [],
       "manualSubjects": [],
       "people": [
-        "DANIEL SANTOS"
+        "DANIEL SANTOS",
+        "PABLO PORTUGAL"
       ],
       "manualPeople": [],
       "places": [],
@@ -1060381,16 +1060415,91 @@
       "manualTitle": "",
       "keywords": [
         "agrodefesa",
-        "jornal da cultura"
+        "linha",
+        "padrão",
+        "inferior",
+        "cinegrafista",
+        "definido",
+        "standby",
+        "editor",
+        "bloco",
+        "local",
+        "total",
+        "editar",
+        "aparecida",
+        "abadia",
+        "daniel"
       ],
       "manualKeywords": [],
       "subjects": [],
       "manualSubjects": [],
       "people": [
-        "MICHELI ROSA"
+        "MICHELI ROSA",
+        "JORNAL BRASIL CENTRAL",
+        "Informações Cabeça",
+        "DESVIO DE CARNE DE UM FRIGORÍFICO QUE",
+        "ATLÉTICO SE ENFRENTAM HOJE ÀS OITO HORAS",
+        "TEM AGRADADO OS MAIS DIFERENTES",
+        "O JBC ESTÁ NO AR",
+        "COMENTAR NAS NOSSAS REDES SOCIAIS",
+        "SUGESTÃO OU RECLAMAÇÃO NO NOSSO",
+        "DA SILVA VT",
+        "ESQUEMA DE DESVIO DE CARNE DE UM",
+        "LAYSA MILOGRAMA ESTÁ CHEGANDO PARA NOS",
+        "BOA TARDE LAYSA",
+        "AOS FAMILIARES QUE ELA TERIA",
+        "FOI CONDENADO POR HOMICÍDIO QUALIFICADO",
+        "Nota Pé",
+        "RUAS DE GOIÂNIA",
+        "TRAVAR O TRÂNSITO EM VÁRIOS PONTOS DE",
+        "ACABA NA PRÓXIMA SEGUNDA",
+        "ALGUM DÉBITO EM ABERTO COM A PREFEITURA",
+        "PRÓXIMA SEGUNDA-FEIRA O PRAZO PARA VOCÊ",
+        "SABER TODOS OS DETALHES DESSA",
+        "IMPORTÂNCIA DE CONSELHOS",
+        "IGUALDADE RACIAL",
+        "MUNICÍPIOS GOIANOS IMPLANTAREM COSELHOS",
+        "ACOMPANHA E TRAZ OS DETALHES",
+        "ENERGIADA SGG",
+        "GASTOS COM ENERGIA ELÉTRICA",
+        "LIVRE DE ENERGIA PARA REDUZIR OS GASTOS",
+        "SUPERINTENDENTE DE ENERGIA DA SECRETARIA",
+        "A PANELINHA DA NEGA",
+        "EQUIPE APROVEITOU PARA CONHECER UMA",
+        "RESPONSÁVEIS POR PODA",
+        "PRA FAZER O SERVIÇO",
+        "GOVERNADOR DE GOIÁS",
+        "BRUNELLE PORTELA",
+        "COMANDANTE-GERAL PM GOIÁS",
+        "UMA VISTORIA NAS OBRAS DE PAVIMENTAÇÃO DA",
+        "PRIMEIRA SEDE PRÓPRIA DA POLÍCIA MILITAR NO",
+        "MARIANA MARTINS",
+        "CAIXETA RAMOS",
+        "PEC. E ABASTEC",
+        "PROMOVEU ENCONTRO COM OS FUNCIONÁRIOS",
+        "TRABALHO DELES É FUNDAMENTAL PARA",
+        "PRES. DA ALEGO",
+        "ASSEMBLEIA COM O GOVERNO DO ESTADO PARA",
+        "FISCALIZAÇÃO SET",
+        "VOCÊ AGORA",
+        "CLIPE JOGO ATLETICO X VILA CLIPE",
+        "COMENTARISTA TBC ESPORTE",
+        "NOVA SEDE DO CENTRO DE",
+        "GERENTE DE LOJA",
+        "GER. DE FISCALIZAÇÃO DO",
+        "VT- DF",
+        "EMAGRECEDORA PELO SUS",
+        "emagrecedoras de forma gratuita pelo Sistema Único",
+        "ENCANTANDO O PÚBLICO COM",
+        "CONTRA DSTs",
+        "ENFERMEIRA E SUPERVISORA",
+        "O HDT OFERECEU PALESTRA SOBRE",
+        "SEXUALMENTE TRANSMISSÍVEIS PARA"
       ],
       "manualPeople": [],
-      "places": [],
+      "places": [
+        "UMA BOA PEDIDA. / UM"
+      ],
       "manualPlaces": [],
       "organizations": [],
       "manualOrganizations": [],
@@ -1060423,15 +1060532,28 @@
       "keywords": [
         "férias escolares",
         "crianças",
-        "jornal da cultura",
-        "escolares",
-        "férias"
+        "anos",
+        "coordenado",
+        "figueiredo",
+        "mandarino",
+        "programa",
+        "olívia",
+        "clara",
+        "lazer",
+        "osean",
+        "maia",
+        "sesc",
+        "coronadoo",
+        "passos"
       ],
       "manualKeywords": [],
       "subjects": [],
       "manualSubjects": [],
       "people": [
-        "RAFAELLA OLIVEIRA"
+        "RAFAELLA OLIVEIRA",
+        "Rafaella Oliveira- Aracaju",
+        "Charles Passos- supervisor de recreação",
+        "Caio Ribeiro"
       ],
       "manualPeople": [],
       "places": [],
@@ -1060491,18 +1060613,28 @@
       "manualTitle": "",
       "keywords": [
         "preparativos natal",
-        "jornal da cultura",
+        "apresentações",
+        "caminhoneiro",
+        "programação",
+        "washington",
+        "aparecida",
+        "culturais",
+        "realizada",
+        "mesquita",
+        "presença",
+        "cantata",
         "goiânia",
-        "goiás - go",
-        "goiânia - go",
-        "preparativos",
+        "marcelo",
+        "claro",
         "natal"
       ],
       "manualKeywords": [],
       "subjects": [],
       "manualSubjects": [],
       "people": [
-        "SOFIA MAGALHÃES"
+        "SOFIA MAGALHÃES",
+        "INGRID LOPES",
+        "SOFIA MAGALHÃES MOSTRA PRA GENTE"
       ],
       "manualPeople": [],
       "places": [
@@ -1060521,14 +1060653,19 @@
       "keywords": [
         "time de futebol do agro",
         "saúde",
-        "jornal da cultura",
-        "tv brasil central",
-        "goiás - go",
-        "goiânia",
-        "goiânia - go",
-        "futebol",
         "agro",
-        "time"
+        "pereira",
+        "investimentos",
+        "campeonato",
+        "executivo",
+        "inclusive",
+        "novidades",
+        "parcerias",
+        "treinador",
+        "destacar",
+        "europeus",
+        "negócios",
+        "pretente"
       ],
       "manualKeywords": [],
       "subjects": [
@@ -1060536,7 +1060673,11 @@
       ],
       "manualSubjects": [],
       "people": [
-        "PEDRO HENRIQUE RABELO"
+        "PEDRO HENRIQUE RABELO",
+        "LEONARDO RODOVALHO",
+        "IGOR CÁSSIO",
+        "LEO RAFAEL",
+        "SOLIMAR FERNANDES"
       ],
       "manualPeople": [],
       "places": [
@@ -1060558,11 +1060699,18 @@
         "teste de covid",
         "testagem coronavirus",
         "saúde",
-        "jornal da cultura",
-        "tv brasil central",
-        "goiás - go",
-        "goiânia",
-        "goiânia - go"
+        "karina",
+        "higienização",
+        "autoridades",
+        "importância",
+        "enfermeira",
+        "isolamento",
+        "aparecida",
+        "explosão",
+        "lourenço",
+        "máscaras",
+        "orientam",
+        "pimentel"
       ],
       "manualKeywords": [],
       "subjects": [
@@ -1060570,7 +1060718,8 @@
       ],
       "manualSubjects": [],
       "people": [
-        "MARIANA RABELLO"
+        "MARIANA RABELLO",
+        "MARIANA RABELO TEM OS DETALHES"
       ],
       "manualPeople": [],
       "places": [
@@ -1060614,6 +1060763,317 @@
       "organizations": [
         "Senado Federal",
         "TV SENADO"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018751": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "jornal da cultura",
+        "catve - pr"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [
+        "CATVE - PR"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018752": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "jornal da cultura",
+        "tv cultura - rj"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [
+        "TV CULTURA - RJ"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018753": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "jornal da cultura"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018754": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "pres",
+        "trabalhadores",
+        "oportunidade",
+        "empresários",
+        "organização",
+        "implantada",
+        "descansar",
+        "grazielly",
+        "movimenta",
+        "vendedora",
+        "comércio",
+        "dezembro",
+        "impactos",
+        "mesquita",
+        "trabalho"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "MARIANA RABELLO",
+        "MARISA CARNEIRO"
+      ],
+      "manualPeople": [],
+      "places": [
+        "GOIÂNIA",
+        "GOIÁS - GO",
+        "GOIÂNIA - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018755": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "sonoras",
+        "programação",
+        "garantida",
+        "crianças",
+        "diversão",
+        "especial",
+        "mesquita",
+        "mutirama",
+        "adultos",
+        "agradar",
+        "janeiro",
+        "marcelo",
+        "começo",
+        "parque",
+        "neste"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "TAYARA CRISTINA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "GOIÂNIA",
+        "GOIÁS - GO",
+        "GOIÂNIA - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018756": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "torcedores",
+        "alarcon",
+        "diretor",
+        "futebol",
+        "goiânia",
+        "pacheco",
+        "brasileiro",
+        "campeonato",
+        "comemorar",
+        "conquista",
+        "jogadores",
+        "colorada",
+        "elétrico",
+        "história",
+        "milhares"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "ROMÁRIO POLICARPO VICE PRES. VILA NOVA",
+        "ANA ARAÚJO"
+      ],
+      "manualPeople": [],
+      "places": [
+        "GOIÂNIA",
+        "GOIÁS - GO",
+        "GOIÂNIA - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018757": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "cancelamentos",
+        "assistência",
+        "passageiros",
+        "transtornos",
+        "companhias",
+        "empresária",
+        "obrigações",
+        "washington",
+        "oferecida",
+        "advogado",
+        "reforçam",
+        "atrasos",
+        "durante",
+        "aéreas",
+        "causar"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "SOFIA MAGALHÃES",
+        "RAQUEL TEIXEIRA"
+      ],
+      "manualPeople": [],
+      "places": [
+        "GOIÂNIA",
+        "GOIÁS - GO",
+        "GOIÂNIA - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018758": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "jornal da cultura",
+        "tv brasil central",
+        "goiânia",
+        "goiás - go",
+        "goiânia - go"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "GOIÂNIA",
+        "GOIÁS - GO",
+        "GOIÂNIA - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018759": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "castelo",
+        "porta",
+        "cada",
+        "rá-tim-bum",
+        "televisão",
+        "mundo",
+        "programa",
+        "pode",
+        "personagens",
+        "imaginação",
+        "exposição",
+        "histórias",
+        "cenários",
+        "universo",
+        "agora"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "PASSAGEM GRAVADA NO LOCAL",
+        "ANDRÉ RODRIGUES"
+      ],
+      "manualPeople": [],
+      "places": [
+        "BRINCADEIRAS E MUITA IMAGINAÇÃO. / NO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV CÂMARA"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018760": {
+      "title": "",
+      "manualTitle": "",
+      "keywords": [
+        "política",
+        "jornal da cultura",
+        "tv ceará",
+        "fortaleza",
+        "ceará - ce",
+        "fortaleza - ce"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "política"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "FORTALEZA",
+        "CEARÁ - CE",
+        "FORTALEZA - CE"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV CEARÁ"
       ],
       "manualOrganizations": [],
       "segments": []
