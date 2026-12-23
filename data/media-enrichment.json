@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T22:59:26.031Z",
+  "generatedAt": "2026-12-23T17:28:30.786Z",
   "items": {
     "2822B019835": {
       "title": "Pessoas Andando de Bicicleta — Ciclo Faixa",
@@ -1060349,6 +1060349,272 @@
       ],
       "manualPlaces": [],
       "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018748": {
+      "title": "Sabonetes Feitos com Casca de Marisco",
+      "manualTitle": "",
+      "keywords": [
+        "sabonetes feitos com casca de marisco",
+        "jornal da cultura",
+        "sabonetes",
+        "marisco",
+        "feitos",
+        "casca"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "DANIEL SANTOS"
+      ],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018749": {
+      "title": "Agrodefesa",
+      "manualTitle": "",
+      "keywords": [
+        "agrodefesa",
+        "jornal da cultura"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "MICHELI ROSA"
+      ],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018750": {
+      "title": "Fumaça na Ponte do Rio Negro",
+      "manualTitle": "",
+      "keywords": [
+        "fumaça na ponte do rio negro",
+        "jornal da cultura",
+        "fumaça",
+        "negro",
+        "ponte"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018916": {
+      "title": "Férias Escolares — Crianças",
+      "manualTitle": "",
+      "keywords": [
+        "férias escolares",
+        "crianças",
+        "jornal da cultura",
+        "escolares",
+        "férias"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "RAFAELLA OLIVEIRA"
+      ],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018917": {
+      "title": "Enchentes Paraguai",
+      "manualTitle": "",
+      "keywords": [
+        "enchentes paraguai",
+        "jornal da cultura",
+        "catve - pr",
+        "enchentes",
+        "paraguai"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [
+        "CATVE - PR"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018918": {
+      "title": "Cheia no Rio Paraná",
+      "manualTitle": "",
+      "keywords": [
+        "cheia no rio paraná",
+        "jornal da cultura",
+        "catve - pr",
+        "paraná",
+        "cheia"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [],
+      "manualPlaces": [],
+      "organizations": [
+        "CATVE - PR"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018919": {
+      "title": "Preparativos Natal",
+      "manualTitle": "",
+      "keywords": [
+        "preparativos natal",
+        "jornal da cultura",
+        "goiânia",
+        "goiás - go",
+        "goiânia - go",
+        "preparativos",
+        "natal"
+      ],
+      "manualKeywords": [],
+      "subjects": [],
+      "manualSubjects": [],
+      "people": [
+        "SOFIA MAGALHÃES"
+      ],
+      "manualPeople": [],
+      "places": [
+        "GOIÂNIA",
+        "GOIÁS - GO",
+        "GOIÂNIA - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018920": {
+      "title": "Time de Futebol do Agro",
+      "manualTitle": "",
+      "keywords": [
+        "time de futebol do agro",
+        "saúde",
+        "jornal da cultura",
+        "tv brasil central",
+        "goiás - go",
+        "goiânia",
+        "goiânia - go",
+        "futebol",
+        "agro",
+        "time"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "saúde"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "PEDRO HENRIQUE RABELO"
+      ],
+      "manualPeople": [],
+      "places": [
+        "GOIÁS - GO",
+        "GOIÂNIA",
+        "GOIÂNIA - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018921": {
+      "title": "Teste de Covid — Testagem Coronavirus",
+      "manualTitle": "",
+      "keywords": [
+        "teste de covid",
+        "testagem coronavirus",
+        "saúde",
+        "jornal da cultura",
+        "tv brasil central",
+        "goiás - go",
+        "goiânia",
+        "goiânia - go"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "saúde"
+      ],
+      "manualSubjects": [],
+      "people": [
+        "MARIANA RABELLO"
+      ],
+      "manualPeople": [],
+      "places": [
+        "GOIÁS - GO",
+        "GOIÂNIA",
+        "GOIÂNIA - GO"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "TV BRASIL CENTRAL"
+      ],
+      "manualOrganizations": [],
+      "segments": []
+    },
+    "2457B018922": {
+      "title": "Chegada David Albolumbre e Hugo Motta",
+      "manualTitle": "",
+      "keywords": [
+        "chegada david albolumbre e hugo motta",
+        "política",
+        "jornal da cultura",
+        "tv senado",
+        "brasília - df",
+        "albolumbre",
+        "chegada",
+        "david",
+        "motta",
+        "hugo"
+      ],
+      "manualKeywords": [],
+      "subjects": [
+        "política"
+      ],
+      "manualSubjects": [],
+      "people": [],
+      "manualPeople": [],
+      "places": [
+        "BRASÍLIA - DF"
+      ],
+      "manualPlaces": [],
+      "organizations": [
+        "Senado Federal",
+        "TV SENADO"
+      ],
       "manualOrganizations": [],
       "segments": []
     }
